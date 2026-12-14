@@ -12,6 +12,33 @@ Generic chat invents numbers, buries red flags, and drifts into soft advice. Thi
 
 ---
 
+## About
+
+**Annual Report Red Flags** is an [Agent Skill](https://github.com/vercel-labs/skills) for a **forensic-style checklist read** of an Indian listed company’s **annual report** — accounting signals, governance, related parties — framed as **questions to check**, never as “fraud” claims.
+
+### Problem it solves
+Unconstrained chat jumps to scandal language, skips auditor notes, or invents ratios. This skill puts flags first, cites pages, and marks mismatches as **needs a check** until a person reads the page.
+
+### What this repo is
+- One runnable skill: [`skills/annual-report-red-flags/SKILL.md`](./skills/annual-report-red-flags/SKILL.md)
+- Focus areas: auditor report / CARO / IFC, notes, related parties, cash flow, governance — with bank/NBFC/insurer limits called out
+- Worked example under [`examples/`](./examples/)
+- Shared Market Skills rules in [`shared/`](./shared/)
+
+### Who it is for
+Learners and personal researchers reading Indian annual reports with an agent. Educational only. Not a fraud opinion. Not SEBI-registered research. Personal project — not related to any employer.
+
+### What you should attach
+The official annual report PDF (company site or BSE/NSE). More years help; the skill proceeds with what you give and says when more years would help.
+
+### Install
+```bash
+npx skills add VitruvianBrain/annual-report-red-flags
+```
+Then restart the agent, attach the report, and run `/annual-report-red-flags`.
+
+Part of the **Market Skills** set (six separate repos, same standard). See sibling links below.
+
 ## What you give / what you get
 
 | Give it | You get |
