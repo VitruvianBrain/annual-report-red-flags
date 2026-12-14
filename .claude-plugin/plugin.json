@@ -1,0 +1,19 @@
+{
+  "name": "annual-report-red-flags",
+  "version": "0.2.0",
+  "description": "Forensic-style red-flag read of an Indian listed company's annual report: accounts, governance, related parties \u2014 questions, not verdicts.",
+  "author": {
+    "name": "Abhilash Rathod"
+  },
+  "homepage": "https://github.com/VitruvianBrain/annual-report-red-flags#readme",
+  "repository": "https://github.com/VitruvianBrain/annual-report-red-flags",
+  "license": "MIT",
+  "keywords": [
+    "india",
+    "markets",
+    "sebi",
+    "skills",
+    "compliance",
+    "annual-report-red-flags"
+  ]
+}
